@@ -20,13 +20,13 @@ Jede User Story umfasst:
 
 | Datei                      | Titel                                  | Status    |
 |---------------------------|----------------------------------------|-----------|
-| `US01_SelectProfile.md`   | Benutzer wählt ein Profil aus          | ⬜ Offen   |
-| `US02_DeclareTripType.md` | Auswahl zwischen „privat“ und „geschäftlich“ | ⬜ Offen   |
-| `US03_AddTransport.md`    | Transportmittel hinzufügen             | ⬜ Offen   |
-| `US04_AddHotel.md`        | Hotelbuchung erfassen                  | ⬜ Offen   |
-| `US05_AddMeeting.md`      | Meeting hinzufügen                     | ⬜ Offen   |
-| `US06_EditTrip.md`        | Bestehenden Trip bearbeiten            | ⬜ Offen   |
-| `US07_DeleteTrip.md`      | Trip löschen                           | ⬜ Offen   |
-| `US08_ViewTrips.md`       | Eigene Reisen anzeigen lassen          | ⬜ Offen   |
+| [`US01_SelectProfile.md`](./US01_SelectProfile.md)   | Benutzer wählt ein Profil aus          | ⬜ Offen   |
+| [`US02_DeclareTripType.md`](./US02_DeclareTripType.md) | Auswahl zwischen „privat“ und „geschäftlich“ | ⬜ Offen   |
+| [`US03_AddTransport.md`](./US03_AddTransport.md)    | Transportmittel hinzufügen             | ⬜ Offen   |
+| [`US04_AddHotel.md`](./US04_AddHotel.md)            | Hotelbuchung erfassen                  | ⬜ Offen   |
+| [`US05_AddMeeting.md`](./US05_AddMeeting.md)        | Meeting hinzufügen                     | ⬜ Offen   |
+| [`US06_EditTrip.md`](./US06_EditTrip.md)            | Bestehenden Trip bearbeiten            | ⬜ Offen   |
+| [`US07_DeleteTrip.md`](./US07_DeleteTrip.md)        | Trip löschen                           | ⬜ Offen   |
+| [`US08_ViewTrips.md`](./US08_ViewTrips.md)          | Eigene Reisen anzeigen lassen          | ⬜ Offen   |
 
 > Die Stories werden mit dem Fortschritt ergänzt und aktualisiert.
