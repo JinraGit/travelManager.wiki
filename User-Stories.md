@@ -20,7 +20,7 @@ Jede User Story umfasst:
 
 | Datei                      | Titel                                  | Status    |
 |---------------------------|----------------------------------------|-----------|
-| [`US01_LoginRegisterAccount.md`](./US01_SelectProfile.md)   | Benutzer loggt sich ein oder registriert einen neuen Account        | ⬜ Offen   |
+| [`US01_LoginRegisterAccount.md`](./US01_SelectProfile.md)   | Benutzer loggt sich ein oder registriert einen neuen Account        | ✅ Abgeschlossen |
 | [`US02_DeclareTripType.md`](./US02_DeclareTripType.md) | Auswahl zwischen „privat“ und „geschäftlich“ | ⬜ Offen   |
 | [`US03_AddTransport.md`](./US03_AddTransport.md)    | Transportmittel hinzufügen             | ⬜ Offen   |
 | [`US04_AddHotel.md`](./US04_AddHotel.md)            | Hotelbuchung erfassen                  | ⬜ Offen   |
