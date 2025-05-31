@@ -6,6 +6,7 @@
 - Spring Security (JWT)
 - H2-Datenbank (dev), MySQL (prod)
 - JPA / Hibernate
+- Docker
 
 ## Verzeichnisstruktur (Ausschnitt)
 
@@ -24,7 +25,7 @@
 
 ## Entitäten
 
-- `User`: ID, Benutzername, Passwort, Rolle
+- `Account`: ID, Benutzername, Passwort, Rolle
 - `Trip`: ID, User, Typ (privat / geschäftlich), Start-/Enddatum
 - `Transport`: ID, Trip, Art, Preis, Datum
 - `Hotel`: ID, Trip, Name, Adresse, Preis
