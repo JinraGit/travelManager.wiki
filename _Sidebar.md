@@ -1,14 +1,12 @@
 # 📘 Navigation
 
-# 📘 Navigation
-
 ## 📌 Projektübersicht
 - [🏠 Startseite](Home)
 - [🧭 IPERKA & Planung](Home#📌-iperka--vorgehensmodell)
 - [🕒 Wochenjournal](Journal)
 
 ## 📋 User Stories
-- [📄 Übersicht User Stories](UserStories.md)
+- [📄 Übersicht User Stories](User Stories.md)
 - [👤 Profil auswählen](US01_SelectProfile.md)
 - [📌 Reisezweck wählen](US02_DeclareTripType.md)
 - [🚆 Transport hinzufügen](US03_AddTransport.md)
