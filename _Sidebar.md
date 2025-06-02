@@ -6,7 +6,7 @@
 - [🕒 Wochenjournal](Journal)
 
 ## 📋 User Stories
-- [📄 Übersicht User Stories](User Stories.md)
+- [📄 Übersicht User Stories](User-Stories.md)
 - [👤 Profil auswählen](US01_SelectProfile.md)
 - [📌 Reisezweck wählen](US02_DeclareTripType.md)
 - [🚆 Transport hinzufügen](US03_AddTransport.md)
