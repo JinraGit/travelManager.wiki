@@ -49,7 +49,7 @@ Die App soll es Benutzer:innen ermöglichen:
 - Entwicklung Backend: Entities → Repositories → Controller
 - Entwicklung Frontend: Login → Dashboard → Trip-Verwaltung
 - Testdaten einfügen
-- Lokale Tests mit Postman und im Browser
+- Lokale Tests mit Swagger-UI(http://localhost:8080/swagger-ui/index.html) und im Browser
 
 ### 5. **Kontrollieren**
 - CRUD-Funktionalität prüfen
