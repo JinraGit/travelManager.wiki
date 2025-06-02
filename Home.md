@@ -70,13 +70,13 @@ Die App soll es Benutzer:innen ermöglichen:
 | Datum       | Aufgabe                            | Status        |
 |-------------|-------------------------------------|---------------|
 | 30.05.2025  | IPERKA Planung & Setup              | ✅ Abgeschlossen |
-| 31.05.2025  | Datenmodell / ER-Diagramm           | ⬜ Offen        |
+| 31.05.2025  | Datenmodell / ER-Diagramm           |✅ Abgeschlossen |
 | 01.06.2025  | Backend Grundstruktur (Spring Boot) | ✅ Abgeschlossen |
 | 02.06.2025  | Frontend Grundstruktur (React)      | ✅ Abgeschlossen |
-| 03.06.2025  | Erste API-Calls (Trips)             | ⬜ Offen        |
+| 03.06.2025  | Erste API-Calls (Trips)             | ✅ Abgeschlossen |
 | 04.06.2025  | Authentifizierung (JWT)             | ✅ Abgeschlossen |
-| 05.06.2025  | Validierung + Testen (Postman, UI)  | ⬜ Offen        |
-| **06.06.2025** | **Zwischenabgabe / Review**         | ⬜ Offen        |
+| 05.06.2025  | Validierung + Testen (Swagger-UI)  | ✅ Abgeschlossen|
+| **06.06.2025** | **Zwischenabgabe / Review**         |✅ Abgeschlossen|
 
 *(Weitere Einträge einfach in der Tabelle ergänzen.)*
 
