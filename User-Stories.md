@@ -21,12 +21,12 @@ Jede User Story umfasst:
 | Datei                      | Titel                                  | Status    |
 |---------------------------|----------------------------------------|-----------|
 | [`US01_LoginRegisterAccount.md`](./US01_SelectProfile.md)   | Benutzer loggt sich ein oder registriert einen neuen Account        | ✅ Abgeschlossen |
-| [`US02_DeclareTripType.md`](./US02_DeclareTripType.md) | Auswahl zwischen „privat“ und „geschäftlich“ | ✅ Abgeschlossen |
+| [`US02_DeclareTripType.md`](./US02_DeclareTripType.md) | Auswahl zwischen „privat“ und „geschäftlich“ | 🛠️ Backend implementiert |
 | [`US03_AddTransport.md`](./US03_AddTransport.md)    | Transportmittel hinzufügen             | ⬜ Offen   |
 | [`US04_AddHotel.md`](./US04_AddHotel.md)            | Hotelbuchung erfassen                  | ⬜ Offen   |
 | [`US05_AddMeeting.md`](./US05_AddMeeting.md)        | Meeting hinzufügen                     | ⬜ Offen   |
-| [`US06_EditTrip.md`](./US06_EditTrip.md)            | Bestehenden Trip bearbeiten            |✅ Abgeschlossen |
-| [`US07_DeleteTrip.md`](./US07_DeleteTrip.md)        | Trip löschen                           |✅ Abgeschlossen |
-| [`US08_ViewTrips.md`](./US08_ViewTrips.md)          | Eigene Reisen anzeigen lassen          |✅ Abgeschlossen|
+| [`US06_EditTrip.md`](./US06_EditTrip.md)            | Bestehenden Trip bearbeiten            |🛠️ Backend implementiert |
+| [`US07_DeleteTrip.md`](./US07_DeleteTrip.md)        | Trip löschen                           |🛠️ Backend implementiert |
+| [`US08_ViewTrips.md`](./US08_ViewTrips.md)          | Eigene Reisen anzeigen lassen          |🛠️ Backend implementiert |
 
 > Die Stories werden mit dem Fortschritt ergänzt und aktualisiert.
