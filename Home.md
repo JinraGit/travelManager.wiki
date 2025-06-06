@@ -67,16 +67,26 @@ Die App soll es Benutzer:innen ermöglichen:
 
 ## 📅 Zeitplan (Aktualisierbar)
 
-| Datum       | Aufgabe                            | Status        |
-|-------------|-------------------------------------|---------------|
-| 30.05.2025  | IPERKA Planung & Setup              | ✅ Abgeschlossen |
-| 31.05.2025  | Datenmodell / ER-Diagramm           |✅ Abgeschlossen |
-| 01.06.2025  | Backend Grundstruktur (Spring Boot) | ✅ Abgeschlossen |
-| 02.06.2025  | Frontend Grundstruktur (React)      | ✅ Abgeschlossen |
-| 03.06.2025  | Erste API-Calls (Trips)             | ✅ Abgeschlossen |
-| 04.06.2025  | Authentifizierung (JWT)             | ✅ Abgeschlossen |
-| 05.06.2025  | Validierung + Testen (Swagger-UI)  | ✅ Abgeschlossen|
-| **06.06.2025** | **Zwischenabgabe / Review**         |✅ Abgeschlossen|
+| Datum       | Aufgabe                                                       | Status         |
+|-------------|----------------------------------------------------------------|----------------|
+| 30.05.2025  | IPERKA Planung & Setup                                         | ✅ Abgeschlossen |
+| 31.05.2025  | Datenmodell / ER-Diagramm                                      | ✅ Abgeschlossen |
+| 01.06.2025  | Backend Grundstruktur (Spring Boot)                            | ✅ Abgeschlossen |
+| 02.06.2025  | Frontend Grundstruktur (React)                                 | ✅ Abgeschlossen |
+| 03.06.2025  | Erste API-Calls (Trips)                                        | ✅ Abgeschlossen |
+| 04.06.2025  | Authentifizierung (JWT)                                        | ✅ Abgeschlossen |
+| 05.06.2025  | Validierung + Testen (Swagger-UI)                              | ✅ Abgeschlossen |
+| 06.06.2025  | Zwischenabgabe / Review                                        | ✅ Abgeschlossen |
+| 10.06.2025  | Backend: Transportmittel mit Reisezeit in Trip integrieren     | ⬜ Offen        |
+| 12.06.2025  | Backend: Hotelverwaltung mit Adressdaten                       | ⬜ Offen        |
+| 13.06.2025  | Frontend: Formulare für Transport & Hotel im Trip-Formular     | ⬜ Offen        |
+| 16.06.2025  | Neue Endpunkte: Meetings nur für Business-Trips im Backend     | ⬜ Offen        |
+| 17.06.2025  | Frontend: Meetings in Business-Trips erfassbar machen          | ⬜ Offen        |
+| 19.06.2025  | UI: Design überarbeiten und vereinheitlichen                   | ⬜ Offen        |
+| 21.06.2025  | Finales Testen aller CRUD-Funktionalitäten & Abhängigkeiten    | ⬜ Offen        |
+| 24.06.2025  | Abschlussdokumentation & Präsentation vorbereiten              | ⬜ Offen        |
+| **26.06.2025** | **Endabgabe / Projektabschluss**                            | ⬜ Offen        |
+
 
 *(Weitere Einträge einfach in der Tabelle ergänzen.)*
 
