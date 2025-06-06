@@ -17,6 +17,18 @@ Parallel dazu übernahm **R.A.** die Verantwortung für das **Frontend**:
 - Aufbau der Hauptseiten (Login, Dashboard, Trip-Form),
 - Anbindung an die geplante REST-API mit Axios.
 
+### 🔄 Gemeinsame Session am 06.06.2025
+
+Heute wurde das Projekt auch erfolgreich bei **R.A. lokal lauffähig** gemacht.  
+Wir haben gemeinsam:
+
+- das Projektsetup (Docker, Skripte, IDE-Konfiguration) auf R.A.s Umgebung angepasst,
+- bestehende technische Unterschiede bei der Ordnerstruktur überbrückt und behoben,
+- das **Issue-Board überarbeitet und erweitert** (Backend & Frontend klar getrennt),
+- **Prioritäten und Aufgabenteilung bis zur Endabgabe am 26.06.2025 festgelegt**.
+
+Diese gemeinsame Planung war wichtig, um die verbleibenden Wochen strukturiert und effizient zu nutzen.
+
 ### 🧠 SCRUM-Ansatz in Kombination mit IPERKA
 
 Obwohl das Projekt nur im Zweierteam realisiert wird, wurde ergänzend zum IPERKA-Vorgehen ein **SCRUM-ähnliches Issue-Board** eingeführt.  
