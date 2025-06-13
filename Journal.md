@@ -29,6 +29,24 @@ Wir haben gemeinsam:
 
 Diese gemeinsame Planung war wichtig, um die verbleibenden Wochen strukturiert und effizient zu nutzen.
 
+### 🔨 Fortschritt am 13.06.2025
+
+Wir haben den heutigen Tag mit einer kurzen Besprechung begonnen und die Tagesaufgaben aufgeteilt.
+
+- **L.H.** hat im **Backend**:
+  - das **Erstellen, Bearbeiten und Löschen von Trips inkl. Hotelinformationen** umgesetzt,
+  - eine Logik integriert, die das **Verhindern von Duplikaten** beim Anlegen eines Hotels sicherstellt,
+  - mit der **Implementierung der Meetings-Funktionalität** begonnen (Erstellen, Lesen, Bearbeiten, Löschen).
+    Aktuell ist jedoch nur ein Meeting speicherbar – bei weiteren Einträgen wird ein SQL-Duplikatsfehler ausgelöst, welcher noch nicht behoben werden konnte.
+
+- **R.A.** hat im **Frontend**:
+  - das **Trip-Formular aufgebaut und gestaltet**,
+  - die zugehörigen **JavaScript-Dateien erstellt**, um Daten aus dem Backend per Fetch/Axios abzurufen.
+
+Am Ende des Tages haben wir uns erneut abgesprochen, die **Ziele für die kommende Woche festgelegt** und das **Issue-Board aktualisiert** sowie priorisiert.
+
+---
+
 ### 🧠 SCRUM-Ansatz in Kombination mit IPERKA
 
 Obwohl das Projekt nur im Zweierteam realisiert wird, wurde ergänzend zum IPERKA-Vorgehen ein **SCRUM-ähnliches Issue-Board** eingeführt.  
