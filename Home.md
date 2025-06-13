@@ -77,8 +77,8 @@ Die App soll es Benutzer:innen ermöglichen:
 | 04.06.2025  | Authentifizierung (JWT)                                        | ✅ Abgeschlossen |
 | 05.06.2025  | Validierung + Testen (Swagger-UI)                              | ✅ Abgeschlossen |
 | 06.06.2025  | Zwischenabgabe / Review                                        | ✅ Abgeschlossen |
-| 10.06.2025  | Backend: Transportmittel mit Reisezeit in Trip integrieren     | ⬜ Offen        |
-| 12.06.2025  | Backend: Hotelverwaltung mit Adressdaten                       | ⬜ Offen        |
+| 10.06.2025  | Backend: Transportmittel mit Reisezeit in Trip integrieren     | ✅ Abgeschlossen |
+| 12.06.2025  | Backend: Hotelverwaltung mit Adressdaten                       | ✅ Abgeschlossen |
 | 13.06.2025  | Frontend: Formulare für Transport & Hotel im Trip-Formular     | ⬜ Offen        |
 | 16.06.2025  | Neue Endpunkte: Meetings nur für Business-Trips im Backend     | ⬜ Offen        |
 | 17.06.2025  | Frontend: Meetings in Business-Trips erfassbar machen          | ⬜ Offen        |
