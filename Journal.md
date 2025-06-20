@@ -31,7 +31,7 @@ Diese gemeinsame Planung war wichtig, um die verbleibenden Wochen strukturiert u
 
 ### 🔨 Fortschritt am 13.06.2025
 
-Wir haben den heutigen Tag mit einer kurzen Besprechung begonnen und die Tagesaufgaben aufgeteilt.
+Wir haben den Tag mit einer kurzen Besprechung begonnen und die Tagesaufgaben aufgeteilt.
 
 - **L.H.** hat im **Backend**:
   - das **Erstellen, Bearbeiten und Löschen von Trips inkl. Hotelinformationen** umgesetzt,
@@ -44,6 +44,17 @@ Wir haben den heutigen Tag mit einer kurzen Besprechung begonnen und die Tagesau
   - die zugehörigen **JavaScript-Dateien erstellt**, um Daten aus dem Backend per Fetch/Axios abzurufen.
 
 Am Ende des Tages haben wir uns erneut abgesprochen, die **Ziele für die kommende Woche festgelegt** und das **Issue-Board aktualisiert** sowie priorisiert.
+
+### 🔨 Fortschritt am 20.06.2025
+
+Wir haben den heutigen Tag erneut mit einer kurzen Besprechung begonnen und die Aufgaben für den Tag und die kommende Woche aufgeteilt.
+
+- **R.A.** hat das **Formular für das Erstellen von Trips** weiter aufgebaut.  
+  Dabei arbeitet er derzeit an der **Lösung bestehender Authorisierungsprobleme** im Zusammenspiel mit dem Backend.
+
+- **L.H.** hat im **Frontend** die **Fetch-Dateien geschrieben** und die **Sidebar angepasst**, um bereits Platzhalter für Meetings und weitere Ansichten vorzubereiten.  
+  Zusätzlich wurde die Meeting-Funktion im Backend so weit entwickelt, dass **Meetings erstellt, bearbeitet und gelöscht** werden können.  
+  Die zugehörige **Fetch-Datei für Meetings im Frontend** wurde ebenfalls erstellt – aktuell fehlt jedoch noch das Formular zur Anzeige und Interaktion mit Meetings im UI.
 
 ---
 
