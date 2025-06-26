@@ -85,7 +85,7 @@ Die App soll es Benutzer:innen ermöglichen:
 | 19.06.2025  | UI: Design überarbeiten und vereinheitlichen                   | ✅ Abgeschlossen |
 | 21.06.2025  | Finales Testen aller CRUD-Funktionalitäten & Abhängigkeiten    | ✅ Abgeschlossen |
 | 24.06.2025  | Abschlussdokumentation                                         | ✅ Abgeschlossen |
-| **26.06.2025** | **Endabgabe / Projektabschluss**                            | ⬜ Offen        |
+| **26.06.2025** | **Endabgabe / Projektabschluss**                            | ✅ Abgeschlossen |
 | 27.06.2025  | Präsentation vorbereiten                                       | ⬜ Offen        |
 
 
