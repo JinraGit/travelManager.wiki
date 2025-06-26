@@ -84,7 +84,8 @@ Die App soll es Benutzer:innen ermöglichen:
 | 17.06.2025  | Frontend: Meetings in Business-Trips erfassbar machen          | ✅ Abgeschlossen |
 | 19.06.2025  | UI: Design überarbeiten und vereinheitlichen                   | ✅ Abgeschlossen |
 | 21.06.2025  | Finales Testen aller CRUD-Funktionalitäten & Abhängigkeiten    | ✅ Abgeschlossen |
-| 24.06.2025  | Abschlussdokumentation & Präsentation vorbereiten              | ⬜ Offen        |
+| 24.06.2025  | Abschlussdokumentation                                         | ✅ Abgeschlossen |
+| 26.06.2025  | Präsentation vorbereiten                                       | ⬜ Offen        |
 | **26.06.2025** | **Endabgabe / Projektabschluss**                            | ⬜ Offen        |
 
 
