@@ -50,8 +50,10 @@
 1. Trip öffnen oder erstellen  
 2. Hotelinfos eingeben  
 3. Formular absenden  
+
 **Erwartetes Ergebnis:** Hotel wird gespeichert, keine Duplikate  
-**Status:** ☐ erfolgreich ☐ fehlgeschlagen
+
+**Status:** erfolgreich ✅
 
 ---
 
@@ -61,8 +63,10 @@
 1. Meeting-Seite öffnen  
 2. Meetingdaten eingeben  
 3. Speichern klicken  
+
 **Erwartetes Ergebnis:** Meeting wird korrekt gespeichert  
-**Status:** ☐ erfolgreich ☐ fehlgeschlagen
+
+**Status:** erfolgreich ✅
 
 ---
 
@@ -73,8 +77,10 @@
 2. Trip auswählen  
 3. Daten ändern  
 4. Speichern  
+
 **Erwartetes Ergebnis:** Änderungen sind sichtbar und übernommen  
-**Status:** ☐ erfolgreich ☐ fehlgeschlagen
+
+**Status:** erfolgreich ✅
 
 ---
 
@@ -85,8 +91,10 @@
 2. Trip auswählen  
 3. „Löschen“ klicken  
 4. Bestätigen  
+
 **Erwartetes Ergebnis:** Trip wird entfernt  
-**Status:** ☐ erfolgreich ☐ fehlgeschlagen
+
+**Status:** erfolgreich ✅
 
 ---
 
@@ -95,5 +103,7 @@
 **Schritte:**
 1. Auf „Meine Reisen“ klicken  
 2. Alle gespeicherten Trips prüfen  
-**Erwartetes Ergebnis:** Nur eigene Trips werden korrekt angezeigt  
-**Status:** ☐ erfolgreich ☐ fehlgeschlagen
+
+**Erwartetes Ergebnis:** Nur eigene Trips werden korrekt angezeigt 
+
+**Status:** erfolgreich ✅
