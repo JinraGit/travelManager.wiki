@@ -1,52 +1,48 @@
 # 🧩 Backend – Struktur & Komponenten
 
-## Technologien
-- Java Spring Boot
-- Spring Web
-- Spring Security (JWT)
-- H2-Datenbank (dev), MySQL (prod)
-- JPA / Hibernate
-- Docker
+## ⚙️ Technologien
 
-## Verzeichnisstruktur (Ausschnitt)
-
----
-
-📁 src/main/java/...
-├── controller/ – REST-Endpunkte
-├── service/ – Business-Logik
-├── repository/ – JPA-Repositories
-├── model/ – Entitäten (Trip, User, Hotel etc.)
-├── security/ – JWT-Auth-Logik
-└── dto/ – Datenübertragungsobjekte
+- Java 17 mit Spring Boot
+- Spring Web für REST-Endpunkte
+- Spring Security mit JWT-Authentifizierung
+- Docker für Deployment
+- JPA / Hibernate (MySQL)
+- Keine Unit-Tests – stattdessen manuelle Testprotokolle
 
 ---
 
+## 🗂️ Projektstruktur
 
-## Entitäten
+**Pfad:** `src/main/java/bbw.tm.backend/`
 
-- `Account`: ID, Benutzername, Passwort, Rolle
-- `Trip`: ID, User, Typ (privat / geschäftlich), Start-/Enddatum
-- `Transport`: ID, Trip, Art, Preis, Datum
-- `Hotel`: ID, Trip, Name, Adresse, Preis
-- `Meeting`: ID, Trip, Beschreibung, Datum, Ort
+| Paket          | Inhalt                                              |
+|----------------|-----------------------------------------------------|
+| `account`      | Registrierung, Login, Rollenverwaltung              |
+| `trip`         | Verwaltung von Trips (privat/geschäftlich)          |
+| `meeting`      | Meetings zu einem Trip                              |
+| `hotel`        | Hotels zu einem Trip                                |
+| `transport`    | Flüge, Zugreisen, Mietwagen etc.                    |
+| `address`      | Wiederverwendbare Adressenkomponenten               |
+| `enums`        | Typen wie `TripType`, `TransportType`, `Role`       |
+| `configuration`| Sicherheit (SecurityConfig, CORS etc.)              |
+| `common`       | Ausnahmen, allgemeine Hilfsklassen                  |
 
-## Sicherheitskonzept
+---
 
-- JWT-Authentifizierung mit Login/Registrierung
-- `AuthController`: `/auth/login`, `/auth/register`
-- Zugang nur mit gültigem Token
+## 📌 Entitäten (Modelle)
 
-## REST-API
+- **`Account`** – Benutzerkonto mit `username`, `email`, `password`, `role`, `enabled`
+- **`Trip`** – Start-/Enddatum, Typ (Enum: BUSINESS | PRIVATE), Account-Zuordnung
+- **`Transport`** – Typ (Enum), Preis, Datum, verknüpft mit einem Trip
+- **`Hotel`** – Name, Adresse, Preis, verknüpft mit einem Trip
+- **`Meeting`** – Ort, Beschreibung, Datum, verknüpft mit einem Trip
 
-- `GET /api/trips` → Alle Trips des Nutzers
-- `POST /api/trips` → Neuen Trip erstellen
-- `PUT /api/trips/{id}` → Trip bearbeiten
-- `DELETE /api/trips/{id}` → Trip löschen
-- Ähnliche Endpunkte für `transport`, `hotels`, `meetings`
+---
 
-## Tests
+## 🔐 Sicherheitskonzept
 
-- Unit-Tests mit JUnit
-- Testdatenbank: H2
-- Integrationstests für Auth & Trip-API
+- Login via `POST /accounts/signin`
+- Registrierung via `POST /accounts/signup`
+- JWT wird bei erfolgreichem Login generiert
+- Token muss bei geschützten Endpunkten im Header mitgesendet werden:
+
