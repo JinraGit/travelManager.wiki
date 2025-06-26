@@ -14,7 +14,7 @@ Erstellt ein neues Benutzerkonto. Bei erfolgreicher Registrierung wird das Konto
   "username": "neuerBenutzer",
   "email": "neuer@user.com",
   "password": "geheimespasswort",
-  "role": "USR"
+  "role": "USER"
 }
 ```
 
