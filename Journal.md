@@ -17,6 +17,8 @@ Parallel dazu übernahm **R.A.** die Verantwortung für das **Frontend**:
 - Aufbau der Hauptseiten (Login, Dashboard, Trip-Form),
 - Anbindung an die geplante REST-API mit Axios.
 
+---
+
 ### 🔄 Gemeinsame Session am 06.06.2025
 
 Heute wurde das Projekt auch erfolgreich bei **R.A. lokal lauffähig** gemacht.  
@@ -28,6 +30,8 @@ Wir haben gemeinsam:
 - **Prioritäten und Aufgabenteilung bis zur Endabgabe am 26.06.2025 festgelegt**.
 
 Diese gemeinsame Planung war wichtig, um die verbleibenden Wochen strukturiert und effizient zu nutzen.
+
+---
 
 ### 🔨 Fortschritt am 13.06.2025
 
@@ -46,6 +50,8 @@ Wir haben den Tag mit einer kurzen Besprechung begonnen und die Tagesaufgaben au
 
 Am Ende des Tages haben wir uns erneut abgesprochen, die **Ziele für die kommende Woche festgelegt** und das **Issue-Board aktualisiert** sowie priorisiert.
 
+---
+
 ### 🔨 Fortschritt am 20.06.2025
 
 Wir haben den heutigen Tag erneut mit einer kurzen Besprechung begonnen und die Aufgaben für den Tag und die kommende Woche aufgeteilt.
@@ -58,6 +64,8 @@ Wir haben den heutigen Tag erneut mit einer kurzen Besprechung begonnen und die 
   - die **Sidebar angepasst**, und bereits Platzhalter für Meetings und weitere Ansichten vorzubereiten.  
   - die Meeting-Funktion im Backend so weit entwickelt, dass **Meetings erstellt, bearbeitet und gelöscht** werden können.  
   - die zugehörige **Fetch-Datei für Meetings im Frontend** erstellt – aktuell fehlt jedoch noch das Formular zur Anzeige und Interaktion mit Meetings im UI.
+
+---
 
 ### 💎 Feinschliff am 26.06.2025 (Projektabgabe)
 
