@@ -21,5 +21,5 @@
 [🎨 Frontend Struktur](Frontend.md)<br>
 
 ## 🧪 Tests & API
-[📊 API-Spezifikation (folgt)](API.md)<br>
-[✅ Tests (folgt)](Tests.md)<br>
+[📊 API-Spezifikation ](API.md)<br>
+[✅ Tests ](Tests.md)<br>
