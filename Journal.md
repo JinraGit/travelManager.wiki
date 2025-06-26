@@ -42,6 +42,7 @@ Wir haben den Tag mit einer kurzen Besprechung begonnen und die Tagesaufgaben au
 - **R.A.** hat im **Frontend**:
   - das **Trip-Formular aufgebaut und gestaltet**,
   - die zugehörigen **JavaScript-Dateien erstellt**, um Daten aus dem Backend per Fetch/Axios abzurufen.
+  - das Formular um interaktive Elemente ergänzt, die abhängig von der Nutzerauswahl dynamisch eingeblendet werden.
 
 Am Ende des Tages haben wir uns erneut abgesprochen, die **Ziele für die kommende Woche festgelegt** und das **Issue-Board aktualisiert** sowie priorisiert.
 
@@ -49,12 +50,21 @@ Am Ende des Tages haben wir uns erneut abgesprochen, die **Ziele für die kommen
 
 Wir haben den heutigen Tag erneut mit einer kurzen Besprechung begonnen und die Aufgaben für den Tag und die kommende Woche aufgeteilt.
 
-- **R.A.** hat das **Formular für das Erstellen von Trips** weiter aufgebaut.  
-  Dabei arbeitet er derzeit an der **Lösung bestehender Authorisierungsprobleme** im Zusammenspiel mit dem Backend.
+- **R.A.** hat im **Frontend**:
+  - das **Formular für das Erstellen von Trips** weiter aufgebaut.
+  - die zuvor bestehenden Autorisierungsprobleme im Zusammenspiel mit dem Backend erfolgreich behoben.
 
-- **L.H.** hat im **Frontend** die **Fetch-Dateien geschrieben** und die **Sidebar angepasst**, um bereits Platzhalter für Meetings und weitere Ansichten vorzubereiten.  
-  Zusätzlich wurde die Meeting-Funktion im Backend so weit entwickelt, dass **Meetings erstellt, bearbeitet und gelöscht** werden können.  
-  Die zugehörige **Fetch-Datei für Meetings im Frontend** wurde ebenfalls erstellt – aktuell fehlt jedoch noch das Formular zur Anzeige und Interaktion mit Meetings im UI.
+- **L.H.** hat im **Frontend**:
+  - die **Sidebar angepasst**, und bereits Platzhalter für Meetings und weitere Ansichten vorzubereiten.  
+  - die Meeting-Funktion im Backend so weit entwickelt, dass **Meetings erstellt, bearbeitet und gelöscht** werden können.  
+  - die zugehörige **Fetch-Datei für Meetings im Frontend** erstellt – aktuell fehlt jedoch noch das Formular zur Anzeige und Interaktion mit Meetings im UI.
+
+### 💎 Feinschliff am 26.06.2025 (Projektabgabe)
+
+- **R.A.** und **L.H.** haben:
+  - die gesamte Anwendung nochmals durchgetestet, um Funktionalität und Stabilität sicherzustellen.
+  - den Code ausgelagert und bereinigt, um die Struktur klarer und wartungsfreundlicher zu gestalten.
+  - das Wiki und die Dokumentation sorgfältig überprüft und ergänzt.
 
 ---
 
