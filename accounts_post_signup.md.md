@@ -14,6 +14,7 @@ Authentifiziert einen Benutzer basierend auf E-Mail und Passwort und liefert bei
   "email": "user@example.com",
   "password": "geheimespasswort"
 }
+```
 
 ---
 
