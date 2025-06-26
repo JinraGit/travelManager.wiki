@@ -1,11 +1,3 @@
-<html><body>
-<!--StartFragment--><html><head></head><body><p>Perfekt! Um das gewünschte Ziel zu erreichen – <strong>per Klick auf „Copy“ eine saubere <code>.md</code>-Datei erhalten</strong> – hast du zwei einfache Möglichkeiten, je nach Plattform:</p>
-<hr>
-<h2>✅ <strong>Möglichkeit A: Lokale <code>.md</code>-Datei sofort nutzbar (Copy + Save)</strong></h2>
-<p>Hier ist der <strong>komplette Inhalt als reines Markdown</strong>. Du kannst einfach auf „Copy“ klicken (oben rechts bei diesem Block – oder per Strg + A → Strg + C) und die Datei lokal als <code>accounts_post_signin.md</code> abspeichern:</p>
-<h3>📦 Datei: <code>accounts_post_signin.md</code></h3>
-<pre><code class="language-md"># 🔐 POST `/accounts/signin`
-
 ## 🧩 Funktion  
 Authentifiziert einen Benutzer basierend auf E-Mail und Passwort und liefert bei Erfolg ein JWT-Token zurück, das für spätere Anfragen benötigt wird.
 
