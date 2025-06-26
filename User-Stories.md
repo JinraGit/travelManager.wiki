@@ -21,7 +21,7 @@ Jede User Story umfasst:
 | Datei                      | Titel                                  | Status    |
 |---------------------------|----------------------------------------|-----------|
 | [`US01_LoginRegisterAccount.md`](./US01_SelectProfile.md)   | Benutzer loggt sich ein oder registriert einen neuen Account        | ✅ Abgeschlossen |
-| [`US02_DeclareTripType.md`](./US02_DeclareTripType.md) | Auswahl zwischen „privat“ und „geschäftlich“ | 🛠️ Backend implementiert |
+| [`US02_DeclareTripType.md`](./US02_DeclareTripType.md) | Auswahl zwischen „privat“ und „geschäftlich“ | ✅ Abgeschlossen   |
 | [`US03_AddTransport.md`](./US03_AddTransport.md)    | Transportmittel hinzufügen             | ✅ Abgeschlossen   |
 | [`US04_AddHotel.md`](./US04_AddHotel.md)            | Hotelbuchung erfassen                  | ✅ Abgeschlossen   |
 | [`US05_AddMeeting.md`](./US05_AddMeeting.md)        | Meeting hinzufügen                     | ✅ Abgeschlossen   |
