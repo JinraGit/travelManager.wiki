@@ -16,14 +16,17 @@
 ---
 
 ### 🧪 T002 – Auswahl zwischen „privat“ und „geschäftlich“
+
 **Ziel:** Der Benutzer kann den Reisetyp korrekt wählen  
 **Schritte:**
 1. Neues Trip-Formular öffnen  
 2. Dropdown mit „privat“ und „geschäftlich“ prüfen  
 3. Beide Optionen wählen  
 4. Abspeichern  
+
 **Erwartetes Ergebnis:** Auswahl bleibt bestehen, wird korrekt gespeichert  
-**Status:** ☐ erfolgreich ☐ fehlgeschlagen
+
+**Status:** erfolgreich ✅
 
 ---
 
