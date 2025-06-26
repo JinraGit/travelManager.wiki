@@ -1,3 +1,4 @@
+
 # 🧩 Backend – Struktur & Komponenten
 
 ## ⚙️ Technologien
@@ -33,8 +34,8 @@
 
 - **`Account`** – Benutzerkonto mit `username`, `email`, `password`, `role`, `enabled`
 - **`Trip`** – Start-/Enddatum, Typ (Enum: BUSINESS | PRIVATE), Account-Zuordnung
-- **`Transport`** – Typ (Enum), Preis, Datum, verknüpft mit einem Trip
-- **`Hotel`** – Name, Adresse, Preis, verknüpft mit einem Trip
+- **`Transport`** – Typ (Enum), Datum, verknüpft mit einem Trip
+- **`Hotel`** – Name, Adresse, verknüpft mit einem Trip
 - **`Meeting`** – Ort, Beschreibung, Datum, verknüpft mit einem Trip
 
 ---
@@ -46,3 +47,6 @@
 - JWT wird bei erfolgreichem Login generiert
 - Token muss bei geschützten Endpunkten im Header mitgesendet werden:
 
+```
+Authorization: Bearer <token>
+```
