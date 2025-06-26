@@ -79,11 +79,11 @@ Die App soll es Benutzer:innen ermöglichen:
 | 06.06.2025  | Zwischenabgabe / Review                                        | ✅ Abgeschlossen |
 | 10.06.2025  | Backend: Transportmittel mit Reisezeit in Trip integrieren     | ✅ Abgeschlossen |
 | 12.06.2025  | Backend: Hotelverwaltung mit Adressdaten                       | ✅ Abgeschlossen |
-| 13.06.2025  | Frontend: Formulare für Transport & Hotel im Trip-Formular     | ⬜ Offen        |
-| 16.06.2025  | Neue Endpunkte: Meetings nur für Business-Trips im Backend     | ⬜ Offen        |
-| 17.06.2025  | Frontend: Meetings in Business-Trips erfassbar machen          | ⬜ Offen        |
-| 19.06.2025  | UI: Design überarbeiten und vereinheitlichen                   | ⬜ Offen        |
-| 21.06.2025  | Finales Testen aller CRUD-Funktionalitäten & Abhängigkeiten    | ⬜ Offen        |
+| 13.06.2025  | Frontend: Formulare für Transport & Hotel im Trip-Formular     | ✅ Abgeschlossen |
+| 16.06.2025  | Neue Endpunkte: Meetings nur für Business-Trips im Backend     | ✅ Abgeschlossen |
+| 17.06.2025  | Frontend: Meetings in Business-Trips erfassbar machen          | ✅ Abgeschlossen |
+| 19.06.2025  | UI: Design überarbeiten und vereinheitlichen                   | ✅ Abgeschlossen |
+| 21.06.2025  | Finales Testen aller CRUD-Funktionalitäten & Abhängigkeiten    | ✅ Abgeschlossen |
 | 24.06.2025  | Abschlussdokumentation & Präsentation vorbereiten              | ⬜ Offen        |
 | **26.06.2025** | **Endabgabe / Projektabschluss**                            | ⬜ Offen        |
 
