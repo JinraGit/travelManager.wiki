@@ -36,9 +36,11 @@
 1. Neues Trip-Formular öffnen  
 2. Transportmittel auswählen  
 3. Details eingeben  
-4. Speichern  
-**Erwartetes Ergebnis:** Transportmittel wird im Trip gespeichert  
-**Status:** ☐ erfolgreich ☐ fehlgeschlagen
+4. Speichern 
+ 
+**Erwartetes Ergebnis:** Transportmittel wird im Trip gespeichert
+  
+**Status:** erfolgreich ✅
 
 ---
 
