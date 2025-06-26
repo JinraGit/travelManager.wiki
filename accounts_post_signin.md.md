@@ -29,8 +29,7 @@ Erstellt ein neues Benutzerkonto. Bei erfolgreicher Registrierung wird das Konto
     "id": 1,
     "username": "neuerBenutzer",
     "email": "neuer@user.com",
-    "role": "USER",
-    "enabled": true
+    "role": "USER"
   }
 }
 ```
