@@ -56,5 +56,5 @@ Pfadparameter:
 
 ## 🧪 Hinweise
 
-- Nur gültige Rollen werden akzeptiert (z. B. `"APPRENTICE"`, `"COACH"`, `"ADMIN"`).
+- Nur gültige Rollen werden akzeptiert (z. B. `"USER"`, `"ADMIN"`).
 - Der Endpunkt ist besonders für Admin-Oberflächen gedacht, um Benutzer zu verwalten.
