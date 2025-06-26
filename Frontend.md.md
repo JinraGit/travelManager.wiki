@@ -1,55 +1,57 @@
 # 🎨 Frontend – Struktur & Komponenten
 
-## Technologien
-- React (Vite)
-- JavaScript
+## ⚙️ Technologien
+
+- React mit Vite
+- JavaScript (ES6+)
 - Bootstrap für Styling
-- Axios für API-Requests
+- Axios für HTTP-Kommunikation
 
-## Verzeichnisstruktur (Ausschnitt)
+---
 
---- 
+## 📁 Projektstruktur
 
-📁 src
-├── App.jsx
-├── main.jsx
-├── components/ – Wiederverwendbare UI-Komponenten
-├── pages/ – Seiten wie Login, Dashboard, TripDetail
-├── services/ – API-Kommunikation mit Axios
-├── context/ – Authentifizierungszustand
-└── assets/ – Bilder, Styles
+**Pfad:** `frontend/src/`
 
---- 
-## Haupt-Komponenten
+| Ordner / Datei         | Beschreibung |
+|------------------------|--------------|
+| `components/`          | Wiederverwendbare UI-Komponenten |
+| ├── `auth/`            | Login- und Registrierungsformulare |
+| ├── `trips/`           | TripForm, ConfirmationModal, Messages |
+| `context/`             | Zustandsverwaltung (Message, Theme) |
+| `layouts/`             | Layout-Komponenten wie Sidebar, AuthLayout |
+| `lib/`                 | Hilfsfunktionen und API-Logik |
+| ├── `auth/`            | Validierung und Login-Funktionen |
+| ├── `constants/`       | Defaultwerte für Hotel/Transport |
+| ├── `meetings/`        | Meeting-Funktionen |
+| ├── `trips/`           | Trip-API-Funktionen |
+| ├── `users/`           | Account-, Admin- und User-Verwaltung |
+| ├── `utils/`           | Utilities für Datum, Session, Formate |
+| `routes/`              | Alle React Router Seiten |
+| ├── `admin/`           | Admin-Funktionen (z. B. Accounts verwalten) |
+| ├── `auth/`            | SignIn/SignUp-Seiten, ProtectedRoute |
+| ├── `dashboard/`       | Willkommensseite |
+| ├── `meeting/`         | CRUD-Routen für Meetings |
+| ├── `trip/`            | CRUD-Routen für Trips |
+| `index.css` / `theme.css` | Globale Styles |
+| `main.jsx`             | React Root-Initialisierung |
+| `router.jsx`           | Definiert Client-seitige Routen |
+| `setupTests.js`        | Testkonfiguration (nicht verwendet) |
 
-### `LoginPage.jsx`
-- Login-Formular
-- Übergibt Login-Daten an API
-- Speichert Token im AuthContext
+---
 
-### `DashboardPage.jsx`
-- Zeigt alle Trips des eingeloggten Nutzers
-- Button zum Erstellen eines neuen Trips
+## 🧠 Zustand & Authentifizierung
 
-### `TripForm.jsx`
-- Formular zur Erstellung oder Bearbeitung eines Trips
-- Felder: Reisetyp, Datum, Preis, Transportmittel, Hotel, Meetings
+- `AuthContext.jsx` (nicht sichtbar): verwaltet Token und Login-Zustand global
+- Verwendung von `useContext()` zum Zugriff auf Auth-Status
 
-### `TripDetail.jsx`
-- Detaillierte Ansicht eines einzelnen Trips mit allen Teilkomponenten
+## 🌐 API-Kommunikation
 
-## Zustandsverwaltung
+- Via Axios in `lib/` (z. B. `trips.js`, `meetings.js`, `accounts.js`)
+- Endpunkte werden dynamisch mit Token versorgt
 
-- `AuthContext.jsx`: Speichert Login-Zustand und JWT
-- Globale Nutzung über `useContext()`
+## 🎯 Besonderheiten
 
-## API-Verbindung
-
-- In `services/api.js`
-- Alle HTTP-Methoden (`GET`, `POST`, `PUT`, `DELETE`) implementiert
-
-## Besonderheiten
-
-- Reiseroutenfilterung (privat / geschäftlich)
-- Validierung der Formulare mit eigenem State
-
+- Formulare mit Validierung & Kontext-Feedback
+- JWT-Token in LocalStorage gespeichert
+- Logische Trennung von Admin- und User-Funktionen
