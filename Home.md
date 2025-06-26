@@ -97,7 +97,6 @@ Die App soll es Benutzer:innen ermöglichen:
 
 - [ER-Modell](./ER-Modell.md)
 - [API-Spezifikation](./API.md)
-- [Wireframes & Mockups](./Design.md)
 - [Frontend Struktur](./Frontend.md)
 - [Backend Struktur](./Backend.md)
 - [Testprotokolle](./Tests.md)
