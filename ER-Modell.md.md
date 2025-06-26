@@ -10,7 +10,7 @@ Die Datenbankstruktur wurde so entworfen, dass alle CRUD-Operationen effizient u
 
 > Das folgende ERD befindet sich im Projekt-Root unter `projectPictures/ERD.png`.
 
-![ER-Modell der Datenbank](../projectPictures/ERD.png)
+![ER-Modell der Datenbank](https://raw.githubusercontent.com/JinraGit/travelManager/main/projectPictures/ERD.png)
 
 ---
 
@@ -46,7 +46,7 @@ Die Datenbankstruktur wurde so entworfen, dass alle CRUD-Operationen effizient u
 
 - Die Meetings-Tabelle ist aktuell so implementiert, dass nur ein Meeting pro Trip persistiert werden kann. Dies ist in Bearbeitung.
 - Die Tabellenstruktur wird laufend aktualisiert und kann sich im Rahmen des Projekts weiterentwickeln.
-- Das ERD wurde mit [dbdiagram.io](https://dbdiagram.io) erstellt und als Bild exportiert.
+- Das ERD wurde mit **DBeaver** erstellt und als Bild exportiert.
 
 ---
 
