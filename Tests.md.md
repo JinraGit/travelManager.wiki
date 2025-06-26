@@ -7,9 +7,11 @@
 2. Auf „Registrieren“ klicken  
 3. Felder korrekt ausfüllen (E-Mail, Passwort etc.)  
 4. Registrieren bestätigen  
-5. Ausloggen, dann erneut einloggen  
+5. Ausloggen, dann erneut einloggen 
+ 
 **Erwartetes Ergebnis:** Account wird erstellt, Login funktioniert ohne Fehler  
-**Status:** ☐ erfolgreich ☐ fehlgeschlagen
+
+**Status:** erfolgreich ✅
 
 ---
 
