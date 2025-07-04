@@ -86,7 +86,7 @@ Die App soll es Benutzer:innen ermöglichen:
 | 21.06.2025  | Finales Testen aller CRUD-Funktionalitäten & Abhängigkeiten    | ✅ Abgeschlossen |
 | 24.06.2025  | Abschlussdokumentation                                         | ✅ Abgeschlossen |
 | **26.06.2025** | **Endabgabe / Projektabschluss**                            | ✅ Abgeschlossen |
-| 27.06.2025  | Präsentation vorbereiten                                       | ⬜ Offen        |
+| 27.06.2025  | Präsentation vorbereiten                                       | ✅ Abgeschlossen |
 
 
 *(Weitere Einträge einfach in der Tabelle ergänzen.)*
